@@ -7,3 +7,6 @@
 </p>
 
 
+<div align="center">
+  <img src="4C30547573.svg" alt="ASCII Art" width="600" />
+</div>
