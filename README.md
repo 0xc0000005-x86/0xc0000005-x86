@@ -345,7 +345,7 @@
 
 <details>
   
-  <summary>434C49434B2048655245</summary>
+  <summary> ۞ 𓎡𓃭1𓎡 𓉔3𓂋3 ۞</summary>
   <br>
   
   <p align="center">
