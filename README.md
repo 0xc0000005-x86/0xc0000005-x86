@@ -352,7 +352,9 @@
     <img src="4b6e6f772074687973656c662e.gif" alt="Demo GIF" width="350" />
   </p>
 
-![Alt text](./terminal.svg)
-
+![B10](./terminal.svg)
 
 </details>
+
+
+![ Cooooooooooooooo1 ](./4C696768742063616E6E6F74206573636170652E.svg)
