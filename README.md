@@ -344,11 +344,14 @@
 
 
 <details>
-  <summary>More</summary>
+  
+  <summary>
+    <img src="4b6e6f772074687973656c662e.gif" alt="434C49434B2048655245" width="150" />
+  </summary>
   <br>
   
   <p align="center">
-    <img src="YOUR_GIF_URL_HERE" alt="Demo GIF" width="350" />
+    <img src="" alt="Demo GIF" width="350" />
   </p>
 
 </details>
