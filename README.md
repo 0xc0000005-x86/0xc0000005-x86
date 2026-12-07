@@ -6,8 +6,12 @@
   <img src="kapAla-ascii.gif" width="600" alt="Profile Banner" />
 </p>
 
+<table align="center">
+  <tr>
+    <td>
+<pre>
 
-```text
+```
 
 
 
@@ -321,4 +325,7 @@
 
 
 
-```
+</pre>
+    </td>
+  </tr>
+</table>
