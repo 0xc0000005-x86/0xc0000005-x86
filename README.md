@@ -341,3 +341,14 @@
 <div align="center">
   <hr width="50%" />
 </div>
+
+
+<details>
+  <summary>More</summary>
+  <br>
+  
+  <p align="center">
+    <img src="YOUR_GIF_URL_HERE" alt="Demo GIF" width="350" />
+  </p>
+
+</details>
