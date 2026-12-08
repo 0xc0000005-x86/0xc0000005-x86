@@ -361,7 +361,7 @@
 
 
 <div align="center">
-  <img src="./6171.svg" alt=" Cooooooooooooooo1 " width="400" />
+  <img src="./6171.svg" alt=" Cooooooooooooooo1 "  />
 </div>
 
 ![ Cooooooooooooooo1 ](./4C696768742063616E6E6F74206573636170652E.svg)
