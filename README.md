@@ -358,4 +358,10 @@
 
 
 ![ Cooooooooooooooo1 ](./4C696768742063616E6E6F74206573636170652E.svg)
-![ Cooooooooooooooo1 ](./NU11.gif)
+
+<div align="center">
+  <img src="./NU11.gif" alt=" Cooooooooooooooo1 " width="400" />
+</div>
+
+
+
