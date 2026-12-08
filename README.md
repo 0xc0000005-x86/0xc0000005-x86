@@ -351,8 +351,11 @@
   <p align="center">
     <img src="4b6e6f772074687973656c662e.gif" alt="Demo GIF" width="350" />
   </p>
-
+  
+![B10](./w00t.svg)
+![B10](./1337.svg)
 ![B10](./terminal.svg)
+
 
 </details>
 
