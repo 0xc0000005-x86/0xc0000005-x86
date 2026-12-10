@@ -400,6 +400,9 @@
 </div>
 
 
+<p align="center">
+  <img src="outro______hehe.svg" alt="Custom Banne3___r   Hello stranger ! R U seeing this then u R soo C00L ;-) " width="100%" />
+</p>
 
 <div align="center">
   <img src="./NU11.gif" alt=" Cooooooooooooooo1 " width="400" />
@@ -410,8 +413,5 @@
 
 
 
-<p align="center">
-  <img src="outro______hehe.svg" alt="Custom Banne3___r   Hello stranger ! R U seeing this then u R soo C00L ;-) " width="100%" />
-</p>
 
 
