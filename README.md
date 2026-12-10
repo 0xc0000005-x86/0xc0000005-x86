@@ -405,7 +405,7 @@
 </p>
 
 <div align="center">
-  <img src="./B146K-H013.svg" alt=" Cooooooooooooooo1 " width="400" />
+  <img src="./B146K-H013.svg" alt=" Cooooooooooooooo1 "  />
 </div>
 
 
