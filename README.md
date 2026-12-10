@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="HI.svg" alt="Profile Banner" />
+</p>
+
+<p align="center">
   <img src="kapAla-ascii.gif" width="600" alt="Profile Banner" />
 </p>
 
