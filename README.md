@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="kapAla-ascii.gif" width="600" alt="Profile Banner" />
+  <img src="kapAla-ascii.gif"  alt="Profile Banner" />
 </p>
 
 <table align="center">
