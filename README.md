@@ -399,6 +399,9 @@
   <img src="./Hehe_hehe_hehe_h3he_hehe_hehe_hehehehehehehehehehe_hehe_hehe_heeehe_hehe.svg" alt=" V3rYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY________Cooooooooooooooo1 "  />
 </div>
 
+<div align="center">
+  <img src="./c0nGr4ts.svg" alt=" Cooooooooooooooo1 "  />
+</div>
 
 <p align="center">
   <img src="outro______hehe.svg" alt="Custom Banne3___r   Hello stranger ! R U seeing this then u R soo C00L ;-) " width="100%" />
