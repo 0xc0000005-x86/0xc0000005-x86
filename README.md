@@ -399,9 +399,7 @@
   <img src="./Hehe_hehe_hehe_h3he_hehe_hehe_hehehehehehehehehehe_hehe_hehe_heeehe_hehe.svg" alt=" V3rYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY________Cooooooooooooooo1 "  />
 </div>
 
-<div align="center">
-  <img src="./c0nGr4ts.svg" alt=" Cooooooooooooooo1 "  />
-</div>
+
 
 <p align="center">
   <img src="outro______hehe.svg" alt="Custom Banne3___r   Hello stranger ! R U seeing this then u R soo C00L ;-) " width="100%" />
@@ -409,6 +407,10 @@
 <!-- 5261626231372048304C33200H0A0M0B0R0A3H2P5D -->
 <div align="center">
   <img src="./B146K-H013.svg" alt=" Cooooooooooooooo1 "  />
+</div>
+
+<div align="center">
+  <img src="./c0nGr4ts.svg" alt=" Cooooooooooooooo1 "  />
 </div>
 
 
